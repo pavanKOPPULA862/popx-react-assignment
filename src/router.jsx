@@ -1,13 +1,13 @@
 import {createBrowserRouter} from "react-router-dom";
-import Welcome from "./pages/Welcome";
+import Welcome from "./pages/Welcome.jsx";
 import Login from "./pages/Login";
 import Signup from "./pages/Signup"; 
-import Account from "./pages/Account"
+import Account from "./pages/Account";
 export const router=createBrowserRouter(
     [
         {
             path:"/",
-            element:<Welcome/>,
+            element:<Welcome/> 
         },
         {
             path:"/login",

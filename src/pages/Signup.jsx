@@ -46,7 +46,7 @@ function Signup() {
                         <label>
                             <input type="radio" name="agency"  />
                             No
-                        </label>
+                    </label>
                     </div>
                 </div>
                 <button className={styles.btn} onClick={()=>navigate("/account" , {

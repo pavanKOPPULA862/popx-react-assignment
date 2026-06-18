@@ -2,7 +2,7 @@ import { useNavigate } from "react-router-dom";
 import styles from "./signup.module.css";
 import { useState } from "react";
 function Signup() {
-    const navigate=useNavigate();
+    const navigate = useNavigate();
     const [email, setEmail] = useState("");
      const [name, setName] = useState("");
     return (
@@ -24,7 +24,7 @@ function Signup() {
 
                 </div>
                 <div className={styles.formGroup}>
-                    <lable>Email*</lable>
+                    <label>Email*</label>
                     <input type="email" onChange={(e)=>setEmail(e.target.value)} placeholder="Enter your email"/>
 
                 </div>
@@ -49,7 +49,7 @@ function Signup() {
                     </label>
                     </div>
                 </div>
-                <button className={styles.btn} onClick={()=>navigate("/account" , {
+                <button className={styles.btn} onClick={()=> navigate("/account" , {
                     state:{
                         email:email ,
                         name:name

@@ -1,6 +1,7 @@
 import { useNavigate } from "react-router-dom";
 import styles from "./signup.module.css";
 function Signup() {
+    const navigate=useNavigate();
     return (
         <div className={styles.signupPage}>
             <div>
@@ -45,7 +46,7 @@ function Signup() {
                         </label>
                     </div>
                 </div>
-                <button className={styles.btn} onClick={()=>Navigate("/account")}>Create Account</button>
+                <button className={styles.btn} onClick={()=>navigate("/account")}>Create Account</button>
 
             </div>
         </div>

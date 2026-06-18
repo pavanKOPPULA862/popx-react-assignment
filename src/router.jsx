@@ -36,6 +36,7 @@ export const router = createBrowserRouter([
       { path: "/", element: <Welcome /> },
       { path: "/signup", element: <Signup /> },
       { path: "/account", element: <Account /> },
+      { path: "/login", element: <Login /> },
     ],
   },
 ]);

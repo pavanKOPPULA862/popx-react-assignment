@@ -1,9 +1,8 @@
 .welcomePage{
     width: 100%;
-    max-width: 450px;
+    
     min-height: 100vh;
-    margin: 0 auto;
-   
+    
     background-color: #cbd7e1;
     display: flex;
     align-items:flex-end;

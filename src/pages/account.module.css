@@ -1,0 +1,73 @@
+.accountPage {
+  width: 100%;
+  max-width: 420px;
+  margin: 0 auto;
+  min-height: 100vh;
+  background: #f7f8f9;
+  font-family: Arial;
+}
+
+
+.header {
+  background: white;
+  padding: 18px;
+  font-weight: bold;
+  border-bottom: 1px solid #ddd;
+}
+
+
+.profileCard {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  
+  margin: 20px;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.avatar {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  background: #6c25ff;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 20px;
+}
+
+.profileInfo h3 {
+  margin: 0;
+}
+
+.profileInfo p {
+  margin: 5px 0 0;
+  font-size: 13px;
+  color: gray;
+ 
+}
+
+
+.profileSection {
+  margin: 25px;
+  font-size: 14px;
+  color: #444;
+  
+
+  
+  
+}
+.profileSection  p{
+border-radius: 5px;
+border-bottom: 0.1px solid rgb(158, 151, 151);
+padding-bottom: 20px;
+}
+
+
+
+
+
+

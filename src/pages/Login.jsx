@@ -15,6 +15,7 @@ function Login() {
 
     navigate("/account", {
       state: {
+        
         email: email
       }
     });

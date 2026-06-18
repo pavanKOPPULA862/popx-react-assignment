@@ -1,6 +1,7 @@
 import { useNavigate } from "react-router-dom";
 import styles from "./signup.module.css";
 function Signup() {
+    const navigate = useNavigate();
     return (
         <div className={styles.signupPage}>
             <div>
@@ -17,12 +18,10 @@ function Signup() {
                 <div className={styles.formGroup}>
                     <label>Phone Number*</label>
                     <input type="text" placeholder="Enter your phone number"/>
-
                 </div>
                 <div className={styles.formGroup}>
-                    <lable>Email*</lable>
+                    <label>Email*</label>
                     <input type="email" placeholder="Enter your email"/>
-
                 </div>
                 <div className={styles.formGroup}>
                     <label>Password*</label>
@@ -33,20 +32,19 @@ function Signup() {
                     <input type="text" placeholder="Enter company name" />
                 </div>
                 <div className={styles.radioSection}>
-                    <p>are you an agency?*</p>
+                    <p>Are you an agency?*</p>
                     <div>
-                        <label >
+                        <label>
                             <input type="radio" name="agency" defaultChecked />
                             Yes
                         </label>
                         <label>
-                            <input type="radio" name="agency"  />
+                            <input type="radio" name="agency" />
                             No
                         </label>
                     </div>
                 </div>
-                <button className={styles.btn} onClick={()=>Navigate("/account")}>Create Account</button>
-
+                <button className={styles.btn} onClick={() => navigate("/account")}>Create Account</button>
             </div>
         </div>
     )

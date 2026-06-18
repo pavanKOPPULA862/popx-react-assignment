@@ -3,27 +3,39 @@ import Welcome from "./pages/Welcome.jsx";
 import Login from "./pages/Login";
 import Signup from "./pages/Signup"; 
 import Account from "./pages/Account";
-export const router=createBrowserRouter(
-    [
-        {
-            path:"/",
-            element:<Welcome/> 
-        },
-        {
-            path:"/login",
-            element:<Login/>,
+import App from "./App.jsx";
+// export const router=createBrowserRouter(
+//     [
+//         {
+//             path:"/",
+//             element:<Welcome/> 
+//         },
+//         {
+//             path:"/login",
+//             element:<Login/>,
 
-        }
-        ,
-        {
-            path:"/signup",
-            element:<Signup/>,
+//         }
+//         ,
+//         {
+//             path:"/signup",
+//             element:<Signup/>,
 
-        },
-        {
-            path:"/account",
-            element:<Account/>,
-        }
+//         },
+//         {
+//             path:"/account",
+//             element:<Account/>,
+//         }
 
-    ]
-)
+//     ]
+// )
+export const router = createBrowserRouter([
+  {
+    path: "/",
+    element: <App />,  
+    children: [
+      { path: "/", element: <Welcome /> },
+      { path: "/signup", element: <Signup /> },
+      { path: "/account", element: <Account /> },
+    ],
+  },
+]);
